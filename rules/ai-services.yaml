@@ -1,0 +1,85 @@
+# Generated from rules/ai-domains.txt by scripts/build_and_validate_rules.py
+# Do not edit directly; update rules/ai-domains.txt and rerun the builder.
+# Total domains: 76
+payload:
+  # OpenAI / ChatGPT
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,openai.azure.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,sora.com
+  # Anthropic / Claude
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  # Google Gemini / AI Studio
+  - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,geller-pa.googleapis.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,jules.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,opal.google
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
+  # Cursor / Codex / AI Coding
+  - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,cline.bot
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
+  - DOMAIN-SUFFIX,copilot.github.com
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,replit.com
+  - DOMAIN-SUFFIX,tabnine.com
+  - DOMAIN-SUFFIX,trae.ai
+  - DOMAIN-SUFFIX,v0.dev
+  - DOMAIN-SUFFIX,windsurf.com
+  # Perplexity / xAI / Grok & Frontier AI
+  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,civitai.com
+  - DOMAIN-SUFFIX,cohere.ai
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,dify.ai
+  - DOMAIN-SUFFIX,elevenlabs.io
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,midjourney.com
+  - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,perplexity.com
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,pplx.ai
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,runwayml.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,x.ai
